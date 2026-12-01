@@ -20,6 +20,7 @@ Files without an extension are recognized by their name (`Makefile`, `Dockerfile
 - **NFO, DIZ and ANS files** open with tight lines, so ASCII art stays connected (*Line spacing* → *Always tight for NFO/DIZ*)
 - **Occurrence highlighting**: select a word and its other occurrences in the visible lines are tinted – whole words for a whole word, parts of words when only part of a word is selected (*View elements* → *Highlight occurrences*)
 - **Search field** in the top bar or status bar (off by default; *View elements* → *Search field in the toolbar*, or `Search=2` for just a search button that opens it): Enter = next, Shift+Enter = previous, the `.*` button searches with a regular expression; `Ctrl+Shift+F` jumps to the field
+- The selection is marked in the minimap too (only the selected columns)
 - Word wrap (`W`) and minimap as icon buttons – dimmed while off, with tooltips; line numbers, indent guides and a column line at the cursor (both switchable under *View elements*), highlighted current line
 - Language picker at the top left, in case a file was recognized wrongly; next to it the encoding picker (UTF-8, UTF-16, Windows and DOS code pages), also in the context menu
 - Select with the mouse (double-click: word, click on a line number: line), copy with Ctrl+C, select all with Ctrl+A
@@ -29,7 +30,9 @@ Files without an extension are recognized by their name (`Makefile`, `Dockerfile
 - Printing (File > Print): colored on white paper, with line numbers unless `PrintLineNumbers=0`; Total Commander's "wrap text" and "fit to page" options are respected; with text selected, "Selection" prints only that text
 - Light and dark design (automatic like Windows, like Total Commander, or fixed) in the Windows 11 look; color schemes Ayu (Light, Dark, Mirage, Mirage Light), GitHub, Solarized, One, Catppuccin, Gruvbox, Tokyo Night, Rosé Pine and Visual Studio (each in a light and a dark variant)
 - Text encodings: UTF-8, UTF-16 (with or without BOM) and legacy code pages (Windows 125x, CP866, CP850, KOI8, Shift-JIS, GBK, Big5, ...), detected automatically and switchable in the context menu (Encoding); DOS text (box drawing characters, umlauts) is recognized as CP437/CP850/CP852/CP866, and NFO, DIZ, ASC and ANS files open as CP437 by default; files up to 512 MB
-- Status bar with language, encoding, line endings, number of lines (`Lines: 250 (12)` – 12 of 250 lines selected) and the cursor position
+- Status bar with language, encoding, line endings and zoom on the left; on the right the cursor position, the number of selected characters and the number of lines (`Lines: 250 (12)` – 12 of 250 lines selected)
+- **Vim mode** (off by default; *View elements* → *Vim mode (navigation)*, or `VimMode=1`): move like in vim – `h j k l`, `w b e`, `0 ^ $`, `gg G` (`12G`), `H M L`, `{ }`, `%`, `f t` with `;` `,`, marks, `Ctrl+D` / `Ctrl+U`, `zz zt zb`, `zo zc za zM zR` for folds, `n N * #` for searching (`/` jumps to the search field), `:` for *Go to line*, `v` / `V` to select and `y` to copy, counts such as `5j`. The status bar shows `NORMAL` / `VISUAL` / `V-LINE`. Navigation only – nothing is edited. The letter keys then belong to Synta (Esc, F keys and Ctrl keys still reach Total Commander, Esc closes the Lister)
+- **Relative line numbers** like vim's `relativenumber` (*View elements* → *Relative line numbers*, or `RelativeNumbers=1`): the line numbers show the distance from the cursor line, which keeps its own number
 - English and German user interface (follows the Windows language)
 
 ## Own languages and color schemes
@@ -139,6 +142,8 @@ More options – *Word wrap*, *Minimap*, *Line numbers*, *Text cursor*, *Buttons
 | `FoldCount` | `1` / `0` (default `0`) | Show the number of hidden lines behind the dots of a folded block, e.g. `... (121 Lines)`; also in the context menu under *Code folding* |
 | `IndentGuides` | `1` / `0` (default `1`) | Vertical lines at every tab stop of the indentation; also in the context menu under *View elements* → *Indent guides* |
 | `ColumnGuide` | `1` / `0` (default `0`) | A vertical line at the column of the cursor; also in the context menu under *View elements* → *Cursor column line* |
+| `RelativeNumbers` | `1` / `0` (default `0`) | Line numbers show the distance from the cursor line; the cursor line shows its own number; also in the context menu under *View elements* → *Relative line numbers* |
+| `VimMode` | `1` / `0` (default `0`) | Vim keys for navigation (normal and visual mode, see above); switches the text cursor on; also in the context menu under *View elements* → *Vim mode (navigation)* |
 | `Occurrences` | `1` / `0` (default `1`) | Tint the other occurrences of the selected word (whole words for a whole word, parts of words for a partial selection; visible lines only); also in the context menu under *View elements* → *Highlight occurrences* |
 | `Search` | `0` / `1` / `2` (default `0`) | `1` = search field in the toolbar (top bar or status bar, see `Buttons`), `2` = only a search button that opens and closes the field (Esc closes it); also in the context menu under *View elements* → *Search field in the toolbar* |
 | `SearchRegex` | `1` / `0` (default `0`) | The search field searches with a regular expression (ECMAScript syntax, line by line); toggled by the `.*` button |

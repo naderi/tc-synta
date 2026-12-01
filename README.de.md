@@ -20,6 +20,7 @@ Dateien ohne Endung werden an ihrem Namen (`Makefile`, `Dockerfile`) an einer `#
 - **NFO-, DIZ- und ANS-Dateien** öffnen mit engen Zeilen, damit ASCII-Art zusammenhängt (*Zeilenabstand* → *Bei NFO/DIZ immer eng*)
 - **Vorkommen markieren**: Wird ein Wort markiert, werden seine weiteren Vorkommen in den sichtbaren Zeilen getönt – ganze Wörter bei einem ganzen Wort, Wortteile bei einer Teilauswahl (*Anzeigeelemente* → *Vorkommen markieren*)
 - **Suchfeld** in der oberen Leiste oder der Statusleiste (standardmäßig aus; *Anzeigeelemente* → *Suchfeld in der Leiste*, oder `Search=2` für nur eine Such-Schaltfläche, die es öffnet): Eingabe = weiter, Umschalt+Eingabe = zurück, die Schaltfläche `.*` sucht mit regulärem Ausdruck; `Strg+Umschalt+F` springt ins Feld
+- Die Markierung wird auch in der Minimap angezeigt (nur die markierten Spalten)
 - Zeilenumbruch (`W`) und Minimap als Symbol-Schaltflächen – gedimmt, wenn aus, mit Tooltips; Zeilennummern, Einrückungslinien und eine Spaltenlinie am Cursor (beide unter *Anzeigeelemente* schaltbar), hervorgehobene aktuelle Zeile
 - Sprachauswahl oben links, falls eine Datei falsch erkannt wurde; daneben die Kodierungsauswahl (UTF-8, UTF-16, Windows- und DOS-Codepages), auch im Kontextmenü
 - Mit der Maus markieren (Doppelklick: Wort, Klick auf eine Zeilennummer: Zeile), mit Strg+C kopieren, mit Strg+A alles markieren
@@ -29,7 +30,9 @@ Dateien ohne Endung werden an ihrem Namen (`Makefile`, `Dockerfile`) an einer `#
 - Drucken (Datei > Drucken): farbig auf weißem Papier, mit Zeilennummern, außer bei `PrintLineNumbers=0`; die Optionen "Text umbrechen" und "Auf Seite einpassen" des Total Commanders werden beachtet; bei markiertem Text druckt "Markierung" nur diesen Text
 - Helles und dunkles Design (automatisch wie Windows, wie Total Commander oder fest) im Windows-11-Stil; Farbschemen Ayu (Light, Dark, Mirage, Mirage Light), GitHub, Solarized, One, Catppuccin, Gruvbox, Tokyo Night, Rosé Pine und Visual Studio (jeweils hell und dunkel)
 - Textkodierungen: UTF-8, UTF-16 (mit oder ohne BOM) und ältere Codepages (Windows 125x, CP866, CP850, KOI8, Shift-JIS, GBK, Big5, ...), automatisch erkannt und im Kontextmenü umschaltbar (Kodierung); DOS-Text (Rahmenzeichen, Umlaute) wird als CP437/CP850/CP852/CP866 erkannt, NFO-, DIZ-, ASC- und ANS-Dateien öffnen standardmäßig als CP437; Dateien bis 512 MB
-- Statusleiste mit Sprache, Kodierung, Zeilenenden, Zeilenzahl (`Zeilen: 250 (12)` – 12 von 250 Zeilen markiert) und Cursorposition
+- Statusleiste mit Sprache, Kodierung, Zeilenenden und Zoom links; rechts die Cursorposition, die Zahl der markierten Zeichen und die Zeilenzahl (`Zeilen: 250 (12)` – 12 von 250 Zeilen markiert)
+- **Vim-Modus** (standardmäßig aus; *Anzeigeelemente* → *Vim-Modus (Navigation)* oder `VimMode=1`): bewegen wie in Vim – `h j k l`, `w b e`, `0 ^ $`, `gg G` (`12G`), `H M L`, `{ }`, `%`, `f t` mit `;` `,`, Marken, `Strg+D` / `Strg+U`, `zz zt zb`, `zo zc za zM zR` für Faltungen, `n N * #` zum Suchen (`/` springt zum Suchfeld), `:` für *Gehe zu Zeile*, `v` / `V` zum Markieren und `y` zum Kopieren, Zähler wie `5j`. Die Statusleiste zeigt `NORMAL` / `VISUAL` / `V-LINE`. Nur Navigation – es wird nichts bearbeitet. Die Buchstabentasten gehören dann Synta (Esc, F-Tasten und Strg-Tasten erreichen weiter den Total Commander, Esc schließt den Lister)
+- **Relative Zeilennummern** wie `relativenumber` in Vim (*Anzeigeelemente* → *Relative Zeilennummern* oder `RelativeNumbers=1`): Die Zeilennummern zeigen den Abstand zur Cursorzeile, die ihre eigene Nummer behält
 - Deutsche und englische Oberfläche (folgt der Windows-Sprache)
 
 ## Eigene Sprachen und Farbschemen
@@ -139,6 +142,8 @@ Weitere Optionen – *Zeilenumbruch*, *Minimap*, *Zeilennummern*, *Textcursor*, 
 | `FoldCount` | `1` / `0` (Standard `0`) | Zahl der ausgeblendeten Zeilen hinter den Punkten eines gefalteten Blocks anzeigen, z. B. `... (121 Zeilen)`; auch im Kontextmenü unter *Code falten* |
 | `IndentGuides` | `1` / `0` (Standard `1`) | Senkrechte Linien an jedem Tabstopp der Einrückung; auch im Kontextmenü unter *Anzeigeelemente* → *Einrückungslinien* |
 | `ColumnGuide` | `1` / `0` (Standard `0`) | Senkrechte Linie in der Spalte des Cursors; auch im Kontextmenü unter *Anzeigeelemente* → *Spaltenlinie am Cursor* |
+| `RelativeNumbers` | `1` / `0` (Standard `0`) | Zeilennummern zeigen den Abstand zur Cursorzeile; die Cursorzeile zeigt ihre eigene Nummer; auch im Kontextmenü unter *Anzeigeelemente* → *Relative Zeilennummern* |
+| `VimMode` | `1` / `0` (Standard `0`) | Vim-Tasten zur Navigation (Normal- und Visual-Modus, siehe oben); schaltet den Textcursor ein; auch im Kontextmenü unter *Anzeigeelemente* → *Vim-Modus (Navigation)* |
 | `Occurrences` | `1` / `0` (Standard `1`) | Weitere Vorkommen des markierten Wortes tönen (ganze Wörter bei ganzem Wort, Wortteile bei Teilauswahl; nur sichtbare Zeilen); auch im Kontextmenü unter *Anzeigeelemente* → *Vorkommen markieren* |
 | `Search` | `0` / `1` / `2` (Standard `0`) | `1` = Suchfeld in der Leiste (oben oder Statusleiste, siehe `Buttons`), `2` = nur eine Such-Schaltfläche, die das Feld ein- und ausblendet (Esc schließt es); auch im Kontextmenü unter *Anzeigeelemente* → *Suchfeld in der Leiste* |
 | `SearchRegex` | `1` / `0` (Standard `0`) | Das Suchfeld sucht mit regulärem Ausdruck (ECMAScript-Syntax, zeilenweise); schaltet die Schaltfläche `.*` um |
