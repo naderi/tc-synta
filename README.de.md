@@ -25,7 +25,7 @@ Dateien ohne Endung werden an ihrem Namen (`Makefile`, `Dockerfile`) an einer `#
 - Mit der Maus markieren (Doppelklick: Wort, Klick auf eine Zeilennummer: Zeile), mit Strg+C kopieren, mit Strg+A alles markieren
 - URLs (http, https, ftp, www., mailto) werden als Links eingefärbt; Strg+Klick öffnet sie im Standardbrowser bzw. Mailprogramm (der Mauszeiger wird zur Hand, solange Strg gedrückt ist; mit `LinkClick=1` genügt ein einfacher Klick)
 - Suche mit dem Suchen-Dialog des Total Commanders (F7 / F3; beginnt am Cursor bzw. beim aktuellen Treffer und springt am Ende nach oben), Gehe zu Zeile (Strg+G), Sprung zur passenden Klammer (Strg+B) oder Markieren bis dorthin (Strg+Alt+B; das Klammerpaar am Cursor wird hervorgehoben); F4 bearbeitet die Datei im Editor des Total Commanders
-- Zoom mit Strg+Mausrad oder Strg+/Strg- (auch Ziffernblock); Schriftart und Tabulatorbreite wählbar
+- Zoom mit Strg+Mausrad oder Strg+/Strg- (auch Ziffernblock), Strg+0 setzt ihn zurück; die Zoomstufe steht in der Statusleiste und im Kontextmenü unter *Zoom*; Schriftart und Tabulatorbreite wählbar. Alt+Links / Alt+Rechts (vorherige / nächste Datei) gibt Synta an den Total Commander weiter
 - Drucken (Datei > Drucken): farbig auf weißem Papier, mit Zeilennummern, außer bei `PrintLineNumbers=0`; die Optionen "Text umbrechen" und "Auf Seite einpassen" des Total Commanders werden beachtet; bei markiertem Text druckt "Markierung" nur diesen Text
 - Helles und dunkles Design (automatisch wie Windows, wie Total Commander oder fest) im Windows-11-Stil; Farbschemen Ayu (Light, Dark, Mirage, Mirage Light), GitHub, Solarized, One, Catppuccin, Gruvbox, Tokyo Night, Rosé Pine und Visual Studio (jeweils hell und dunkel)
 - Textkodierungen: UTF-8, UTF-16 (mit oder ohne BOM) und ältere Codepages (Windows 125x, CP866, CP850, KOI8, Shift-JIS, GBK, Big5, ...), automatisch erkannt und im Kontextmenü umschaltbar (Kodierung); DOS-Text (Rahmenzeichen, Umlaute) wird als CP437/CP850/CP852/CP866 erkannt, NFO-, DIZ-, ASC- und ANS-Dateien öffnen standardmäßig als CP437; Dateien bis 512 MB
@@ -78,6 +78,8 @@ JSON und XML zeigt auch [TreeView](https://totalcmd.net/plugins/treeview) (als B
 | F7 / F3 | Suchen (Suche des Total Commanders) |
 | F4 | Datei im Editor des Total Commanders bearbeiten |
 | Strg+Mausrad, Strg+/Strg- (auch Ziffernblock) | Zoom |
+| Strg+0 (auch Ziffernblock) | Zoom zurücksetzen (auf `ZoomDefault`, standardmäßig 100 %) |
+| Alt+Links / Alt+Rechts | Vorherige / nächste Datei (macht der Total Commander) |
 | Pfeiltasten, Bild auf / ab, Pos1, Ende | Scrollen |
 | F1 | Über Synta |
 
@@ -118,7 +120,9 @@ Weitere Optionen – *Zeilenumbruch*, *Minimap*, *Zeilennummern*, *Textcursor*, 
 | `LightScheme` | Schemaname (Standard `Ayu Light`) | Farbschema im hellen Design |
 | `DarkScheme` | Schemaname (Standard `Ayu Dark`) | Farbschema im dunklen Design (auch `Ayu Mirage`) |
 | `Font` | Schriftname (Standard `Cascadia Mono`) | Code-Schriftart, nur Festbreitenschriften |
-| `FontSize` | `6`–`40` (Standard `10`, Dezimalstellen erlaubt) | Größe in Punkt |
+| `FontSize` | `6`–`40` (Standard `10`, Dezimalstellen erlaubt) | Größe in Punkt (bei 100 % Zoom) |
+| `Zoom` | `30`–`400` (Standard `100`) | Aktueller Zoom in Prozent (wird beim Zoomen gespeichert) |
+| `ZoomDefault` | `30`–`400` (Standard `100`) | Zoomstufe, auf die Strg+0 zurückgeht |
 | `TabWidth` | `1`–`16` (Standard `4`) | Breite eines Tabulators in Zeichen |
 | `Wrap` | `1` / `0` (Standard `0`) | Zeilenumbruch |
 | `LineNumbers` | `1` / `0` (Standard `1`) | Zeilennummern |
