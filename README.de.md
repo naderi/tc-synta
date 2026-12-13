@@ -109,6 +109,7 @@ Zuerst die Umschalttasten `Ctrl` (auch `Strg`), `Shift` (auch `Umschalt`) und `A
 | `FoldBlock` | Strg+Umschalt+[ , Strg+Umschalt+= , Strg+Umschalt+NumMinus |
 | `UnfoldBlock` | Strg+Umschalt+] , Strg+Umschalt+\ , Strg+Umschalt+NumPlus |
 | `ToggleFoldBlock` | Strg+Umschalt+/ |
+| `CopyLine` | Strg+Umschalt+C (nur mit `CopyWord=1`) |
 | `FoldAll` / `UnfoldAll` / `ToggleFoldAll` | wie die Block-Aktionen, mit Strg+Alt statt Strg+Umschalt |
 
 Weitere Optionen – *Zeilenumbruch*, *Minimap*, *Zeilennummern*, *Textcursor*, *Knöpfe* (oben, Statusleiste oder ausgeblendet), *Tabulatorbreite*, *Zeilenabstand*, *Design*, *Farbschema*, *Schriftart…* – stehen im Kontextmenü (Rechtsklick).
@@ -152,6 +153,7 @@ Weitere Optionen – *Zeilenumbruch*, *Minimap*, *Zeilennummern*, *Textcursor*, 
 | `TightExtensions` | Endungen (Standard `nfo diz ans`) | Dateitypen, die bei `AutoTight=1` mit engen Zeilen angezeigt werden; getrennt durch Leerzeichen, Kommas oder Semikolons |
 | `WrapHomeEnd` | `1` / `0` (Standard `1`) | Bei Zeilenumbruch gehen Pos1 / Ende zum Anfang / Ende der angezeigten Zeile; `0`: der ganzen Zeile |
 | `SmartHome` | `1` / `0` (Standard `1`) | Pos1 geht bei eingerückten Zeilen zuerst zum ersten Zeichen, ein zweiter Druck zum Zeilenanfang; `0`: immer zum Zeilenanfang |
+| `CopyWord` | `0` (Standard) / `1` | `1`: Strg+C ohne Markierung markiert und kopiert das Wort am Textcursor, Strg+Umschalt+C (`CopyLine` in `[Keys]`) markiert und kopiert die ganze Zeile samt Zeilenumbruch |
 | `CopyIndent` | `Space` (Standard) / `Tab` | Einrückung beim Kopieren aus der Ansicht *Formatiert anzeigen*: `Tab` macht aus jeder Tabulatorbreite führender Leerzeichen wieder einen Tab (beginnt die Auswahl mitten in einer Zeile, bleibt deren erste Zeile unverändert) |
 | `ExcludeExtensions` | leer (Standard) oder Endungen, z. B. `ts mts` | Dateitypen, die Synta ablehnt, sodass der Total Commander den nächsten Betrachter nimmt; getrennt durch Leerzeichen, Kommas oder Semikolons |
 | `PrintLineNumbers` | `1` / `0` (Standard `1`) | Zeilennummern im Ausdruck |

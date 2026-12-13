@@ -109,6 +109,7 @@ Write the modifiers `Ctrl`, `Shift`, `Alt` first, then one key: a letter or digi
 | `FoldBlock` | Ctrl+Shift+[ , Ctrl+Shift+= , Ctrl+Shift+NumMinus |
 | `UnfoldBlock` | Ctrl+Shift+] , Ctrl+Shift+\ , Ctrl+Shift+NumPlus |
 | `ToggleFoldBlock` | Ctrl+Shift+/ |
+| `CopyLine` | Ctrl+Shift+C (only with `CopyWord=1`) |
 | `FoldAll` / `UnfoldAll` / `ToggleFoldAll` | like the block actions, with Ctrl+Alt instead of Ctrl+Shift |
 
 More options – *Word wrap*, *Minimap*, *Line numbers*, *Text cursor*, *Buttons* (top, status bar or hidden), *Tab width*, *Line spacing*, *Theme*, *Color scheme*, *Font…* – are in the context menu (right click).
@@ -152,6 +153,7 @@ More options – *Word wrap*, *Minimap*, *Line numbers*, *Text cursor*, *Buttons
 | `TightExtensions` | extensions (default `nfo diz ans`) | File types shown with tight lines when `AutoTight=1`; separated by spaces, commas or semicolons |
 | `WrapHomeEnd` | `1` / `0` (default `1`) | With word wrap, Home / End go to the start / end of the displayed row; `0`: of the whole line |
 | `SmartHome` | `1` / `0` (default `1`) | Home goes to the first non-blank character of an indented line first, a second press to the start of the line; `0`: always to the start of the line |
+| `CopyWord` | `0` (default) / `1` | `1`: Ctrl+C without a selection selects and copies the word at the text cursor, and Ctrl+Shift+C (`CopyLine` in `[Keys]`) selects and copies the whole line including its line break |
 | `CopyIndent` | `Space` (default) / `Tab` | Indentation of text copied from the *Show formatted* view: `Tab` turns every tab width of leading spaces back into a tab (a selection that starts in the middle of a line keeps its first line as is) |
 | `ExcludeExtensions` | empty (default) or extensions, e.g. `ts mts` | File types that Synta declines, so Total Commander uses its next viewer; separated by spaces, commas or semicolons |
 | `PrintLineNumbers` | `1` / `0` (default `1`) | Line numbers in the printout |
