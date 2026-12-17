@@ -154,6 +154,8 @@ More options – *Word wrap*, *Minimap*, *Line numbers*, *Text cursor*, *Buttons
 | `WrapHomeEnd` | `1` / `0` (default `1`) | With word wrap, Home / End go to the start / end of the displayed row; `0`: of the whole line |
 | `SmartHome` | `1` / `0` (default `1`) | Home goes to the first non-blank character of an indented line first, a second press to the start of the line; `0`: always to the start of the line |
 | `CopyWord` | `0` (default) / `1` | `1`: Ctrl+C without a selection selects and copies the word at the text cursor, and Ctrl+Shift+C (`CopyLine` in `[Keys]`) selects and copies the whole line including its line break |
+| `ReloadKeepPosition` | `0` (default) / `1` | `1`: reloading the same file (F2 in Lister) keeps the scroll position instead of jumping to the start |
+| `NotFoundMessage` | `0` (default) / `1` | `1`: a search that finds nothing (F3) shows a short "Not found" note over the text that disappears by itself |
 | `CopyIndent` | `Space` (default) / `Tab` | Indentation of text copied from the *Show formatted* view: `Tab` turns every tab width of leading spaces back into a tab (a selection that starts in the middle of a line keeps its first line as is) |
 | `ExcludeExtensions` | empty (default) or extensions, e.g. `ts mts` | File types that Synta declines, so Total Commander uses its next viewer; separated by spaces, commas or semicolons |
 | `PrintLineNumbers` | `1` / `0` (default `1`) | Line numbers in the printout |
