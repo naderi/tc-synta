@@ -123,7 +123,8 @@ Weitere Optionen – *Zeilenumbruch*, *Minimap*, *Zeilennummern*, *Textcursor*, 
 | `Theme` | `0` automatisch (Standard), `1` hell, `2` dunkel, `3` wie Total Commander | `0` ist dunkel, wenn der Total Commander oder Windows dunkel ist; `3` folgt nur dem Dunkelmodus des Total Commanders |
 | `LightScheme` | Schemaname (Standard `Ayu Light`) | Farbschema im hellen Design |
 | `DarkScheme` | Schemaname (Standard `Ayu Dark`) | Farbschema im dunklen Design (auch `Ayu Mirage`) |
-| `Font` | Schriftname (Standard `Cascadia Mono`) | Code-Schriftart, nur Festbreitenschriften |
+| `Font` | Schriftname (Standard `Cascadia Mono`) | Code-Schriftart, nur Festbreitenschriften (siehe `AllFonts`) |
+| `AllFonts` | `1` / `0` (Standard `0`) | `1`: Der Schriftdialog bietet alle Schriften an; proportionale wirken gesperrt, weil Synta in einem festen Raster zeichnet |
 | `FontSize` | `6`–`40` (Standard `10`, Dezimalstellen erlaubt) | Größe in Punkt (bei 100 % Zoom) |
 | `Zoom` | `30`–`400` (Standard `100`) | Aktueller Zoom in Prozent (wird beim Zoomen gespeichert) |
 | `ZoomDefault` | `30`–`400` (Standard `100`) | Zoomstufe, auf die Strg+0 zurückgeht |

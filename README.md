@@ -123,7 +123,8 @@ More options – *Word wrap*, *Minimap*, *Line numbers*, *Text cursor*, *Buttons
 | `Theme` | `0` automatic (default), `1` light, `2` dark, `3` like Total Commander | `0` is dark if Total Commander or Windows is dark; `3` follows only Total Commander's dark mode |
 | `LightScheme` | scheme name (default `Ayu Light`) | Color scheme in light mode |
 | `DarkScheme` | scheme name (default `Ayu Dark`) | Color scheme in dark mode (also `Ayu Mirage`) |
-| `Font` | font name (default `Cascadia Mono`) | Code font, fixed-pitch fonts only |
+| `Font` | font name (default `Cascadia Mono`) | Code font, fixed-pitch fonts only (see `AllFonts`) |
+| `AllFonts` | `1` / `0` (default `0`) | `1`: the font dialog offers every font; proportional ones look spaced out, as Synta draws on a fixed grid |
 | `FontSize` | `6`–`40` (default `10`, decimals allowed) | Size in points (at 100 % zoom) |
 | `Zoom` | `30`–`400` (default `100`) | Current zoom in percent (saved when you zoom) |
 | `ZoomDefault` | `30`–`400` (default `100`) | Zoom level that Ctrl+0 returns to |
